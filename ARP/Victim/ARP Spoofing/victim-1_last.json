@@ -1,0 +1,42 @@
+{
+  "192.168.56.255": {
+    "mac": "ff:ff:ff:ff:ff:ff",
+    "state": "static"
+  },
+  "224.0.0.22": {
+    "mac": "01:00:5e:00:00:16",
+    "state": "static"
+  },
+  "224.0.0.251": {
+    "mac": "01:00:5e:00:00:fb",
+    "state": "static"
+  },
+  "224.0.0.252": {
+    "mac": "01:00:5e:00:00:fc",
+    "state": "static"
+  },
+  "239.255.255.250": {
+    "mac": "01:00:5e:7f:ff:fa",
+    "state": "static"
+  },
+  "10.227.18.55": {
+    "mac": "b6:a9:80:72:d5:36",
+    "state": "dynamic"
+  },
+  "10.227.18.98": {
+    "mac": "28:16:ad:62:f9:1c",
+    "state": "dynamic"
+  },
+  "10.227.18.224": {
+    "mac": "f4:06:69:3b:31:11",
+    "state": "dynamic"
+  },
+  "10.227.18.255": {
+    "mac": "ff:ff:ff:ff:ff:ff",
+    "state": "static"
+  },
+  "255.255.255.255": {
+    "mac": "ff:ff:ff:ff:ff:ff",
+    "state": "static"
+  }
+}

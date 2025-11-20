@@ -1,0 +1,4056 @@
+2025-11-13T16:14:00.513817 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-13T16:14:06.602891 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002133DD65340>, 'Connection ...
+2025-11-13T16:17:03.767841 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-13T16:17:03.890404 Report sent status=401 resp=unauthorized
+2025-11-13T16:17:19.030686 Report sent status=401 resp=unauthorized
+2025-11-13T16:17:34.198811 Report sent status=401 resp=unauthorized
+2025-11-13T16:17:49.345703 Report sent status=401 resp=unauthorized
+2025-11-13T16:18:04.497894 Report sent status=401 resp=unauthorized
+2025-11-13T16:18:19.575112 Report sent status=401 resp=unauthorized
+2025-11-13T16:18:34.806750 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-13T16:18:34.920094 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:18:50.175506 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:19:05.264118 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:19:20.489346 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-13T16:19:35.632652 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:19:50.794734 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:20:05.949554 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:20:27.001537 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000287B2BF8110>, 'Connection ...
+2025-11-13T16:20:42.113590 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-13T16:20:57.971740 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:21:13.449465 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-13T16:21:34.663574 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:10:49.372371 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:10:49.600431 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:11:04.908027 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:11:20.235660 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:11:45.013212 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A2B89D6F00>, 'Connection ...
+2025-11-14T12:12:06.222120 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A2B89D7B00>, 'Connection ...
+2025-11-14T12:13:45.455512 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:13:45.578510 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:14:00.848279 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:14:16.058992 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:14:31.533043 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T12:14:46.739054 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001DB9D967140>: Failed to es...
+2025-11-14T12:27:25.262179 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:27:31.379161 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016EB78053D0>, 'Connection ...
+2025-11-14T12:27:52.520308 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016EB7866BA0>, 'Connection ...
+2025-11-14T12:28:13.670747 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:28:39.847109 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:28:45.966353 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:31:34.669149 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:31:40.804989 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:32:05.035967 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:32:26.286274 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:32:47.472717 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000028E0F8149B0>, 'Connection ...
+2025-11-14T12:33:08.775507 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:33:30.054389 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:33:52.678230 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:34:13.854648 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:34:38.069474 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:34:59.274967 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:35:20.464840 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:35:41.651992 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:36:02.893764 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:36:24.131543 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:36:46.338015 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:37:07.502383 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:37:28.739860 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T12:37:46.982565 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-14T12:38:08.110068 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000028E0F7E7440>, 'Connection ...
+2025-11-14T12:38:59.546736 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:38:59.692444 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T12:39:15.108485 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:39:36.726116 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T12:39:52.317790 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:41:02.141449 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:41:03.495202 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:58:27.701358 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T12:58:30.863278 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:58:46.127007 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:59:04.397198 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:59:19.507251 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:59:35.014651 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T12:59:50.427037 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:00:05.939282 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:00:27.116842 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000130AD6441A0>, 'Connection ...
+2025-11-14T13:00:48.313675 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000130AD644F20>, 'Connection ...
+2025-11-14T13:13:54.776673 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T13:14:00.914095 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022018C04DA0>, 'Connection ...
+2025-11-14T13:14:22.117538 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022018D4ADB0>, 'Connection ...
+2025-11-14T13:15:01.222936 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T13:15:07.324465 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001C7057FA120>, 'Connection ...
+2025-11-14T13:15:28.598173 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001C7057FADE0>, 'Connection ...
+2025-11-14T13:16:40.952198 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T13:16:47.063299 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A1E4989E50>, 'Connection ...
+2025-11-14T13:17:08.350040 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A1E498AB40>, 'Connection ...
+2025-11-14T13:18:00.721486 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T13:18:00.931934 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A149B87E00>: Failed to es...
+2025-11-14T13:18:22.123078 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCAD80>, 'Connection ...
+2025-11-14T13:18:43.330438 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCBAD0>, 'Connection ...
+2025-11-14T13:19:04.695686 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF4A10>, 'Connection ...
+2025-11-14T13:19:25.823949 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCB920>, 'Connection ...
+2025-11-14T13:19:46.070661 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A149CCA630>: Failed to es...
+2025-11-14T13:20:07.798221 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CC9970>, 'Connection ...
+2025-11-14T13:20:28.905280 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF49E0>, 'Connection ...
+2025-11-14T13:20:49.985273 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CC9760>, 'Connection ...
+2025-11-14T13:21:11.092226 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCA9C0>, 'Connection ...
+2025-11-14T13:21:32.185236 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCBDD0>, 'Connection ...
+2025-11-14T13:21:53.379218 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF4650>, 'Connection ...
+2025-11-14T13:22:14.515430 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF5F40>, 'Connection ...
+2025-11-14T13:22:35.745349 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCB5C0>, 'Connection ...
+2025-11-14T13:22:56.849342 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCA1B0>, 'Connection ...
+2025-11-14T13:23:18.004725 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF5160>, 'Connection ...
+2025-11-14T13:23:39.090921 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF5940>, 'Connection ...
+2025-11-14T13:24:00.179441 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A14774D460>, 'Connection ...
+2025-11-14T13:24:21.337704 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCAA20>, 'Connection ...
+2025-11-14T13:24:42.532864 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCB5C0>, 'Connection ...
+2025-11-14T13:24:58.912570 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:25:14.358257 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T13:25:29.643350 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:25:45.055719 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:26:00.441994 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:26:15.704644 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:26:30.891319 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T13:26:46.114831 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:27:01.258193 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:27:16.526138 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:27:31.988917 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:27:47.188888 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:28:02.434811 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T13:28:17.665415 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:28:33.183884 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:28:48.487784 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:29:09.599816 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF7500>, 'Connection ...
+2025-11-14T13:29:30.744549 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF6750>, 'Connection ...
+2025-11-14T13:29:51.919814 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF5A30>, 'Connection ...
+2025-11-14T13:30:13.061425 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCAF90>, 'Connection ...
+2025-11-14T13:30:34.250789 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CC9910>, 'Connection ...
+2025-11-14T13:30:55.435992 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CCB620>, 'Connection ...
+2025-11-14T13:31:16.640873 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A149CF50D0>, 'Connection ...
+2025-11-14T13:32:57.660479 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T13:33:03.786107 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF589BE0>, 'Connection 
+2025-11-14T13:33:24.984144 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF58A6F0>, 'Connection 
+2025-11-14T13:33:46.227444 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF58B3E0>, 'Connection 
+2025-11-14T13:34:07.416538 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF5B82F0>, 'Connection 
+2025-11-14T13:34:22.714584 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:34:37.962989 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:34:53.232593 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:35:08.685439 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:35:24.346414 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:35:40.615913 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:35:55.905108 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:36:11.153421 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:36:27.470743 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:36:42.788884 Report sent status=200 resp={"alerts_generated":0,"status":"ok"}
+
+2025-11-14T13:37:00.195705 Report sent status=200 resp={"alerts_generated":2,"status":"ok"}
+
+2025-11-14T13:37:15.675828 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:37:31.114522 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:37:46.586839 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:38:04.865015 Report sent status=200 resp={"alerts_generated":1,"status":"ok"}
+
+2025-11-14T13:38:26.032983 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF5BA240>, 'Connection 
+2025-11-14T13:38:47.211608 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF5BAFF0>, 'Connection 
+2025-11-14T13:39:08.389906 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000016CFF58A150>, 'Connection 
+2025-11-14T14:10:54.770128 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T14:11:00.980597 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T14:11:22.197067 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T14:11:43.257325 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001AF66F0B680>, 'Connection 
+2025-11-14T14:12:04.368283 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T14:12:25.462451 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-14T14:12:40.589430 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:12:55.735627 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:13:10.901971 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:13:26.066135 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:13:41.156352 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:13:56.468911 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:14:11.642927 Report sent status=200 resp={
+  "alerts_generated": 1,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:14:26.879147 Report sent status=200 resp={
+  "alerts_generated": 1,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:14:42.028087 Report sent status=200 resp={
+  "alerts_generated": 1,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:14:57.206702 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:15:12.533950 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:15:27.804968 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "gateway_protection": "Active: 10.227.18.55 -> b6:a9:80:72:d5:36",
+  "status": "ok"
+}
+
+2025-11-14T14:15:48.866817 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001AF66F36150>, 'Connection 
+2025-11-14T14:16:09.933871 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001AF66F09D30>, 'Connection 
+2025-11-14T16:22:17.131843 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-14T16:22:20.569343 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:22:35.831854 Report sent status=200 resp={
+  "alerts_generated": 0,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:22:54.209642 Report sent status=200 resp={
+  "alerts_generated": 3,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:23:11.226441 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:23:28.738896 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:23:44.040000 Report sent status=200 resp={
+  "alerts_generated": 1,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:24:00.685492 Report sent status=200 resp={
+  "alerts_generated": 3,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:24:18.604929 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:24:35.342822 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:24:52.395075 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:25:12.008879 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-14T16:25:29.053963 Report sent status=200 resp={
+  "alerts_generated": 2,
+  "sms_enabled": true,
+  "status": "ok"
+}
+
+2025-11-17T13:41:43.674477 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T13:45:58.817769 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T13:45:59.033898 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:46:14.649796 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:46:29.909332 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:46:45.557579 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:47:01.797843 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:47:19.631678 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:47:40.313233 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T13:47:59.166681 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T13:48:19.634420 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T13:48:38.181685 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T13:48:59.362846 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E85F6ED4F0>, 'Connection 
+2025-11-17T13:49:14.690253 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:49:30.390905 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:49:48.753084 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:50:06.996781 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:50:22.330774 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:50:40.504909 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:50:55.817977 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:51:13.505336 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T13:51:31.727347 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:51:50.380538 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:52:14.818771 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T13:52:30.121292 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:52:49.580896 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:53:10.031959 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T13:53:26.325670 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:53:44.523533 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T13:53:59.739820 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:02:08.360857 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T14:02:14.587538 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C39BB0>, 'Connection 
+2025-11-17T14:02:32.834524 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:02:48.388830 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:03:03.761140 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:03:19.109062 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:03:35.491275 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:03:50.854857 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:04:06.149086 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:04:21.364859 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:04:42.355359 Report sent status=200 resp={
+  "alerts": 2,
+  "status": "ok"
+}
+
+2025-11-17T14:04:59.841976 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:05:17.822151 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:05:33.201016 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:05:48.368425 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:06:08.450319 Report sent status=200 resp={
+  "alerts": 2,
+  "status": "ok"
+}
+
+2025-11-17T14:06:23.834188 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:06:39.200680 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:06:54.442162 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:07:09.793464 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:07:25.061126 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:07:40.313966 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:07:58.854154 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:08:14.324057 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:08:29.581813 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:08:44.803757 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:09:00.325991 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:09:15.661009 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:09:31.010500 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:09:46.165622 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:10:01.582793 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:10:17.170329 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:10:36.933705 Report sent status=200 resp={
+  "alerts": 2,
+  "status": "ok"
+}
+
+2025-11-17T14:10:54.409734 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:11:15.632867 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63080>, 'Connection 
+2025-11-17T14:11:36.893338 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A9F0>, 'Connection 
+2025-11-17T14:11:58.095964 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C39EB0>, 'Connection 
+2025-11-17T14:12:19.324905 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B680>, 'Connection 
+2025-11-17T14:12:40.490600 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63290>, 'Connection 
+2025-11-17T14:13:01.698005 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D5589340>, 'Connection 
+2025-11-17T14:13:22.821237 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3AB10>, 'Connection 
+2025-11-17T14:13:44.036668 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C39460>, 'Connection 
+2025-11-17T14:14:05.349337 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C61D30>, 'Connection 
+2025-11-17T14:14:26.665103 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C60EF0>, 'Connection 
+2025-11-17T14:14:47.956174 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C39190>, 'Connection 
+2025-11-17T14:15:09.286222 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B0E0>, 'Connection 
+2025-11-17T14:15:30.440520 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3BC20>, 'Connection 
+2025-11-17T14:15:51.614965 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63290>, 'Connection 
+2025-11-17T14:16:12.918471 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3BAA0>, 'Connection 
+2025-11-17T14:16:34.046361 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A3F0>, 'Connection 
+2025-11-17T14:16:55.193006 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A9F0>, 'Connection 
+2025-11-17T14:17:16.327696 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63440>, 'Connection 
+2025-11-17T14:17:37.698128 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C633E0>, 'Connection 
+2025-11-17T14:17:58.993590 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A120>, 'Connection 
+2025-11-17T14:18:19.070489 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:18:34.821143 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:18:50.180749 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:19:11.457481 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:19:31.035949 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:19:52.370933 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63470>, 'Connection 
+2025-11-17T14:20:13.590124 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C62F60>, 'Connection 
+2025-11-17T14:20:34.791369 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3AC60>, 'Connection 
+2025-11-17T14:20:49.982602 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:21:05.319683 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:21:25.626913 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:21:45.488069 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:22:04.739211 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:22:20.013379 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:22:35.585100 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:22:56.820118 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C61DF0>, 'Connection 
+2025-11-17T14:23:17.914437 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C620F0>, 'Connection 
+2025-11-17T14:23:39.101565 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C39B50>, 'Connection 
+2025-11-17T14:24:00.335775 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B4D0>, 'Connection 
+2025-11-17T14:24:21.440610 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C61670>, 'Connection 
+2025-11-17T14:24:42.624153 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63740>, 'Connection 
+2025-11-17T14:25:03.834896 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A630>, 'Connection 
+2025-11-17T14:25:25.025496 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3AB40>, 'Connection 
+2025-11-17T14:25:46.209367 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B1D0>, 'Connection 
+2025-11-17T14:26:07.319435 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63740>, 'Connection 
+2025-11-17T14:26:28.413855 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C60530>, 'Connection 
+2025-11-17T14:26:49.636575 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3A510>, 'Connection 
+2025-11-17T14:27:10.834623 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B920>, 'Connection 
+2025-11-17T14:27:32.016983 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C62630>, 'Connection 
+2025-11-17T14:27:53.226447 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C63950>, 'Connection 
+2025-11-17T14:38:34.341810 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001F2D7C3B140>, 'Connection 
+2025-11-17T14:38:57.092488 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T14:38:57.305383 Report sent status=200 resp={"alerts":0,"status":"ok"}
+
+2025-11-17T14:39:12.486665 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:39:28.348987 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:39:43.525276 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:39:58.677634 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:40:13.937617 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:40:29.731455 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:40:45.197955 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:41:06.407041 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A65273C170>, 'Connection 
+2025-11-17T14:41:27.569715 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A65273CF80>, 'Connection 
+2025-11-17T14:42:18.381184 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T14:42:18.579459 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:42:33.847429 Report sent status=200 resp={"alerts":0,"status":"ok"}
+
+2025-11-17T14:42:49.175890 Report sent status=200 resp={"alerts":1,"status":"ok"}
+
+2025-11-17T14:43:10.352152 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000026E777EA8D0>, 'Connection 
+2025-11-17T14:43:31.806062 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:43:53.080729 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:44:14.981720 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:44:31.298158 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:44:46.801301 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:45:02.228472 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:45:17.658074 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:45:37.864757 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:45:57.922377 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:46:19.125570 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000026E77814800>, 'Connection 
+2025-11-17T14:46:34.731174 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:46:50.674217 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T14:47:06.063741 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T14:47:06.228185 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:47:26.090217 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:47:46.360981 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T14:48:09.372899 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:48:27.635159 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:48:42.981810 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:49:04.174070 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BBF50>, 'Connection 
+2025-11-17T14:49:25.379201 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715E0DA0>, 'Connection 
+2025-11-17T14:49:46.561934 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BACF0>, 'Connection 
+2025-11-17T14:50:07.761900 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715B9CD0>, 'Connection 
+2025-11-17T14:50:28.987918 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000028170EA8CE0>, 'Connection 
+2025-11-17T14:50:50.160776 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715E0CE0>, 'Connection 
+2025-11-17T14:51:11.345594 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000028170EAB230>, 'Connection 
+2025-11-17T14:51:32.519413 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BA5D0>, 'Connection 
+2025-11-17T14:51:53.716248 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BB590>, 'Connection 
+2025-11-17T14:52:14.820171 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715E0C50>, 'Connection 
+2025-11-17T14:52:36.049384 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715E1A90>, 'Connection 
+2025-11-17T14:52:57.230869 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BBA70>, 'Connection 
+2025-11-17T14:53:18.418019 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BA810>, 'Connection 
+2025-11-17T14:53:39.542568 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002816F316F90>, 'Connection 
+2025-11-17T14:54:00.765182 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715E0350>, 'Connection 
+2025-11-17T14:54:21.975261 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000028171558CB0>, 'Connection 
+2025-11-17T14:54:43.153770 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BA0F0>, 'Connection 
+2025-11-17T14:55:04.351170 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000281715BB2F0>, 'Connection 
+2025-11-17T14:56:27.521421 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T14:56:27.685188 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:56:42.995607 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:56:58.337120 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:57:13.678209 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:57:29.964173 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:57:51.386198 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T14:58:06.704021 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:58:21.883297 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:58:37.124809 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:58:52.410249 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:59:07.647489 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:59:22.884228 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:59:38.133952 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T14:59:53.363566 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:00:08.554949 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:00:23.787855 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:00:39.142095 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:01:18.827625 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:01:19.214991 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:01:34.480473 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:01:50.727296 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:02:06.059028 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:02:21.365606 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:02:39.613017 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:02:54.960882 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:03:10.539567 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:03:26.788688 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:03:42.252302 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:03:57.553671 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:04:13.096318 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:04:29.930467 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:04:45.649331 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:05:03.926478 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:05:19.711541 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:05:35.261303 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:05:52.491817 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:06:08.467821 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:06:26.897933 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T15:06:48.122368 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000012BFE31BD10>, 'Connection 
+2025-11-17T15:08:08.274778 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:08:08.771077 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:08:24.353996 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:08:39.661867 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:08:57.339415 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:09:12.673309 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:09:28.048539 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:09:49.016082 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T15:10:04.274655 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:10:19.574314 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:10:40.841944 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:11:02.168765 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:11:23.706302 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:11:45.219903 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:12:06.628424 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:12:15.890243 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:12:23.115594 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:12:46.539506 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:13:58.807812 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:14:04.704028 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:14:28.967107 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:14:50.140355 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E9829FAC60>, 'Connection 
+2025-11-17T15:15:12.334021 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:15:37.472635 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:15:55.309636 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:16:16.148387 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:16:37.383358 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E982A20E90>, 'Connection 
+2025-11-17T15:16:53.193863 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:17:08.746916 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:17:29.942897 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E9829FAC90>, 'Connection 
+2025-11-17T15:17:51.124440 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E9829F94C0>, 'Connection 
+2025-11-17T15:18:12.346600 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E982A21040>, 'Connection 
+2025-11-17T15:18:33.580632 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E982A21820>, 'Connection 
+2025-11-17T15:18:54.766610 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E9829F9580>, 'Connection 
+2025-11-17T15:19:07.580293 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:19:13.698772 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000029101F1E150>, 'Connection 
+2025-11-17T15:19:28.831079 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000291021CA7B0>: Failed to es
+2025-11-17T15:19:50.001574 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000291021CB500>, 'Connection 
+2025-11-17T15:20:11.215722 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000291021F82F0>, 'Connection 
+2025-11-17T15:20:20.258624 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:20:26.377831 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000024668989B80>, 'Connection 
+2025-11-17T15:20:37.344802 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:20:43.458732 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D02C599A00>, 'Connection 
+2025-11-17T15:21:54.261581 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:22:00.382507 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279A7969B80>, 'Connection 
+2025-11-17T15:22:21.588935 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279A796A840>, 'Connection 
+2025-11-17T15:22:42.866402 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279A796AD20>, 'Connection 
+2025-11-17T15:23:04.086088 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279A7998350>, 'Connection 
+2025-11-17T15:23:21.688828 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:23:21.801192 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025749F2F6E0>: Failed to es
+2025-11-17T15:23:37.011411 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002574A7EA810>: Failed to es
+2025-11-17T15:23:56.200485 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:23:56.302929 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002B6ABE1F440>: Failed to es
+2025-11-17T15:24:11.463703 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002B6AC54A780>: Failed to es
+2025-11-17T15:24:26.597927 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002B6AC54B440>: Failed to es
+2025-11-17T15:24:41.802657 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002B6AC578170>: Failed to es
+2025-11-17T15:24:56.988098 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002B6AC5192E0>: Failed to es
+2025-11-17T15:25:12.868696 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:25:28.199806 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:25:43.497532 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:25:58.720456 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:26:13.927564 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:26:29.165303 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:26:44.446868 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:26:59.696345 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:27:14.978905 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:27:30.227778 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:27:45.579056 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:28:03.867469 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:28:25.058313 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6AC57A240>, 'Connection 
+2025-11-17T15:28:46.173790 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6AC54B410>, 'Connection 
+2025-11-17T15:29:07.386201 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6AC54A7E0>, 'Connection 
+2025-11-17T15:29:28.555514 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6AC54B140>, 'Connection 
+2025-11-17T15:31:03.507338 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:31:03.647793 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:31:18.961468 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:31:34.226404 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:31:49.866315 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:32:09.634197 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T15:32:31.121673 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:32:52.408717 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:33:08.820343 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T15:33:30.027604 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000219393ACC20>, 'Connection 
+2025-11-17T15:33:51.195684 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002193938BF50>, 'Connection 
+2025-11-17T15:34:12.394944 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002193938A570>, 'Connection 
+2025-11-17T15:34:33.588401 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002193932BB60>, 'Connection 
+2025-11-17T15:34:54.807872 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000219393AD940>, 'Connection 
+2025-11-17T15:35:15.894505 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000021939389BE0>, 'Connection 
+2025-11-17T15:37:24.666112 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:37:25.978377 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:37:41.234696 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:37:56.956821 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:38:12.479589 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:38:28.320777 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:38:44.587774 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:38:59.830045 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:39:18.097408 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:39:33.357993 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:39:48.613079 Report sent status=200 resp={"real_alerts":0,"status":"ok"}
+
+2025-11-17T15:40:00.865977 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:40:04.413561 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:40:19.701049 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:40:37.928514 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:40:53.226026 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:41:08.519285 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:41:17.500351 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:41:17.654349 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:41:35.512904 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:41:35.714880 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:41:51.208910 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:42:12.728749 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:42:34.214162 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:42:55.728878 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:43:16.997023 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:43:41.819492 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:43:43.106620 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T15:44:05.503316 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T15:44:05.727815 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:44:20.995021 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:44:36.279225 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:44:51.573368 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:45:06.863625 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:45:25.129703 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:45:40.379359 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T15:46:01.581700 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:46:22.875963 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:46:44.503215 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-17T15:47:05.683490 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000019F3DA3B7D0>, 'Connection 
+2025-11-17T16:07:23.114437 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T16:07:23.770491 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:07:38.942660 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:07:54.272892 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:08:15.418188 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000019D036EA750>, 'Connection 
+2025-11-17T16:08:36.559406 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000019D036EB380>, 'Connection 
+2025-11-17T16:08:51.744676 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:09:07.169980 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:09:23.371061 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:09:41.586572 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:09:57.077032 Report sent status=200 resp={"protected":true,"real_attacks_blocked":0,"status":"ok"}
+
+2025-11-17T16:10:18.240776 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000019D036EB380>, 'Connection 
+2025-11-17T16:10:55.581810 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T16:10:55.732934 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:11:20.206096 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:11:35.613633 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:11:50.800598 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:12:09.189926 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:12:28.304776 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T16:12:47.990928 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:13:07.311496 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:13:22.570500 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:13:37.780777 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:13:57.315899 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:14:15.536595 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-17T16:14:36.674005 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ABBC20>, 'Connection 
+2025-11-17T16:14:57.818410 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ABB320>, 'Connection 
+2025-11-17T16:15:18.969594 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37AB92E0>, 'Connection 
+2025-11-17T16:15:40.105604 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ADCC50>, 'Connection 
+2025-11-17T16:16:01.277041 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E3544F020>, 'Connection 
+2025-11-17T16:16:22.477358 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ABA090>, 'Connection 
+2025-11-17T16:16:43.631957 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ABB1A0>, 'Connection 
+2025-11-17T16:17:04.775537 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022E37ADD640>, 'Connection 
+2025-11-17T16:17:09.561579 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T16:17:15.662282 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000021D607DE150>, 'Connection 
+2025-11-17T16:17:29.487100 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T16:17:29.675582 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:17:44.853692 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:18:03.053868 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:18:18.233614 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:18:33.464834 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:18:48.721488 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:19:03.895111 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:19:25.042002 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEBA70>, 'Connection 
+2025-11-17T16:19:46.183753 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0C680>, 'Connection 
+2025-11-17T16:20:07.317825 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0D6D0>, 'Connection 
+2025-11-17T16:20:28.464795 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEB6B0>, 'Connection 
+2025-11-17T16:20:49.602228 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEA1B0>, 'Connection 
+2025-11-17T16:21:10.747269 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D49624F8C0>, 'Connection 
+2025-11-17T16:21:31.886502 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0D790>, 'Connection 
+2025-11-17T16:21:53.025485 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AE9B50>, 'Connection 
+2025-11-17T16:22:14.160609 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEB140>, 'Connection 
+2025-11-17T16:22:35.302054 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEB680>, 'Connection 
+2025-11-17T16:22:56.451184 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0C6E0>, 'Connection 
+2025-11-17T16:23:17.602552 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEBE30>, 'Connection 
+2025-11-17T16:23:38.739163 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEAF90>, 'Connection 
+2025-11-17T16:23:59.883199 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AEA210>, 'Connection 
+2025-11-17T16:24:21.022782 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0C170>, 'Connection 
+2025-11-17T16:24:42.160043 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0E540>, 'Connection 
+2025-11-17T16:25:03.275928 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496AE9340>, 'Connection 
+2025-11-17T16:25:21.552288 Report sent status=200 resp={
+  "alerts": 0,
+  "status": "ok"
+}
+
+2025-11-17T16:25:39.961507 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:25:58.197156 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:26:16.441604 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:26:31.871997 Report sent status=200 resp={
+  "alerts": 1,
+  "status": "ok"
+}
+
+2025-11-17T16:26:53.011626 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0EB40>, 'Connection 
+2025-11-17T16:27:14.146360 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001D496B0C1D0>, 'Connection 
+2025-11-17T16:30:02.660743 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-17T16:30:03.186833 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-17T16:30:21.544365 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:30:39.863462 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:30:58.786768 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:31:17.832481 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:31:37.285936 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:31:53.057349 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:32:08.211413 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-17T16:32:29.338407 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002276D74BF80>, 'Connection 
+2025-11-18T08:56:16.306538 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 15s
+2025-11-18T08:56:16.439906 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T08:56:31.546081 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:56:46.702889 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:57:01.812007 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:57:19.475651 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:57:36.354528 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:57:54.677831 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:58:09.861329 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:58:27.970267 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:58:43.127751 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:58:58.296387 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:59:13.474741 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T08:59:31.646142 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T08:59:46.893945 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:00:02.085323 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:00:17.292862 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:00:32.501278 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:00:52.029715 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:01:11.997445 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:01:31.554187 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:01:50.606122 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:02:05.811403 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:02:24.087176 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:02:39.267905 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:02:54.378990 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:03:09.520035 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:03:24.707432 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:03:39.818989 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:03:54.910905 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:04:10.089514 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:05:06.379225 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:05:21.489310 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:05:36.658241 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:05:52.276587 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:06:07.398764 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:06:22.496977 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:06:37.647336 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:06:52.756570 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:07:07.918783 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:07:23.104961 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:07:38.252525 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:07:53.413056 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:08:14.571079 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000021B851B86E0>, 'Connection 
+2025-11-18T09:08:35.714747 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000021B851B9040>, 'Connection 
+2025-11-18T09:08:50.940644 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:09:06.181474 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:09:21.331535 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:09:36.522031 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:09:51.681347 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:10:06.840952 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:10:22.020619 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:10:37.140565 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:10:52.229234 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:11:07.346895 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:11:22.532570 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:11:42.722608 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:11:57.912346 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:12:16.720312 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:12:31.977353 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:12:49.682096 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:13:04.848590 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:13:20.017972 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:13:35.258078 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:13:51.389426 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:14:06.717080 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:14:23.015543 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:14:39.148339 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:14:54.317489 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:15:09.540674 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:15:24.758106 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:15:42.897425 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:15:57.989593 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:16:12.622468 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T09:16:15.727188 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:16:20.826614 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:16:32.148668 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:16:44.255678 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:16:55.438663 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:17:09.752404 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:17:21.092724 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:17:33.308161 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T09:17:39.430858 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:17:50.631193 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:18:01.841959 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:18:57.525954 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T09:19:01.740842 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:19:10.059951 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:15.240085 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:23.481199 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:28.943954 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:37.249076 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:42.407448 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:47.610470 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:52.716528 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:19:57.919184 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:20:09.048279 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:20:20.317052 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:20:31.227638 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:20:41.363455 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:20:51.913659 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:02.970906 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:08.132684 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:13.428779 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:18.652375 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:32.849101 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:21:37.999620 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:21:49.373155 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:22:03.101240 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:22:14.203836 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:22:24.683799 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:22:38.950450 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:22:44.261570 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:22:49.449080 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:22:57.709521 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:02.895201 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:14.095123 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6B6C48AA0>, 'Connection 
+2025-11-18T09:23:22.472152 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:27.711735 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:32.900409 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:38.020598 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:43.212889 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:48.483791 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:53.672153 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:23:59.631159 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:05.380780 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:10.512778 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:15.700695 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:20.860766 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:26.046214 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:32.952401 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:38.410160 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:44.059128 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:49.454658 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:24:54.677933 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:02.967731 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:08.338153 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:13.713463 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:18.916317 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:27.143668 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:32.330678 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:40.697086 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:45.900287 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:54.139560 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:25:59.331750 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:04.546237 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:09.711712 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:14.962482 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:20.183933 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:25.340009 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:30.525583 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:35.774980 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:40.996871 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:46.293618 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:51.527281 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:26:59.782275 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:05.031386 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:13.338401 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:18.616949 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:27.231976 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:32.461412 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:40.720287 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:45.964740 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:54.330508 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:27:59.578958 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:08.076162 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:13.340830 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:21.634398 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:26.849927 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:35.151815 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:46.334178 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6B6C2ABA0>, 'Connection 
+2025-11-18T09:28:51.535471 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:28:59.762875 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:29:04.969523 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:29:10.154001 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:29:21.423872 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:29:32.647324 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:29:43.852677 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:29:55.041576 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:30:06.229951 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:30:17.404321 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:30:28.600254 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:30:39.815206 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:30:51.058081 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:31:00.764569 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:31:11.546480 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:31:22.470101 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:31:32.916831 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:31:43.871225 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:31:49.915372 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:32:01.123752 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:32:12.429572 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:32:23.603177 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:32:34.820075 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:32:43.064483 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:32:52.579955 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:33:03.535990 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:33:14.496131 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:33:25.144199 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:33:36.389557 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:33:44.700388 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:33:55.915613 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:34:01.198693 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:06.439389 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:11.639374 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:16.884964 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:23.006001 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:28.246556 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:33.455906 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:38.767965 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:47.017861 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:34:52.267138 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:03.474947 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6B6C2B260>, 'Connection 
+2025-11-18T09:35:11.698154 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:16.924160 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:22.229308 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:27.476194 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:41.676658 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:35:48.206113 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:35:59.470526 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:36:10.675673 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:36:21.856525 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:36:33.067084 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:36:44.298333 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:36:53.210011 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-18T09:37:04.411219 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002B6B6C2B350>, 'Connection 
+2025-11-18T09:37:20.427051 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T09:37:26.543169 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A2CE1C9B80>, 'Connection 
+2025-11-18T09:37:34.743727 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:37:45.448327 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:37:59.706884 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:38:09.802015 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:38:23.832274 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:38:34.688761 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:38:47.016350 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:38:57.419836 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:39:06.533763 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:39:20.942764 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:39:28.033012 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:39:33.207591 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:39:47.425885 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:39:52.735993 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:39:57.988406 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:03.259679 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:08.527398 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:16.738980 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:21.960523 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:30.186132 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:35.390766 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:40.611447 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:45.792087 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:51.056013 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:40:56.302694 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:41:04.491675 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:41:15.692445 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:41:26.890155 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:41:37.874657 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:41:48.013221 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:41:53.285700 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:42:01.545958 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:42:12.756493 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:42:17.948575 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:42:29.215952 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:42:42.793752 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:42:57.056716 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:43:07.379240 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:43:12.715616 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:43:20.783820 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:43:34.979786 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:43:45.870540 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:00.062524 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:44:10.648928 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:18.907247 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:24.188092 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:32.500623 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:37.713455 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:45.704715 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:50.926709 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:44:59.206285 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:04.460037 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:12.681542 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:17.877478 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:26.078867 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:31.259587 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:39.663718 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:46.492116 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:45:57.140996 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:02.465732 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:15.267704 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:20.899257 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:32.121102 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:46:37.348291 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:48.751785 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:46:59.968268 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A2CE1FB410>, 'Connection 
+2025-11-18T09:47:13.329966 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:47:23.668631 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:47:35.134102 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:47:49.333603 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:47:57.158977 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:48:07.393041 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:48:12.659857 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:48:24.142748 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:48:36.382286 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:48:47.608853 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:48:57.160130 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:49:11.384905 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:49:25.213963 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:49:39.854632 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:49:48.151205 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:49:53.352125 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:49:58.568016 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:03.750872 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:12.012468 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:17.239046 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:25.480606 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:30.713471 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:39.224071 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:44.395923 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:50:55.565991 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A2CE1F9E20>, 'Connection 
+2025-11-18T09:51:03.952514 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:51:09.214428 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:51:23.436558 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:51:37.406860 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:51:45.649322 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:51:56.856689 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:52:08.024714 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:52:18.469192 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:52:29.612608 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:52:41.343336 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:52:52.512240 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:53:03.609726 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:53:14.876974 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:53:25.980001 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:53:31.229524 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:53:42.401963 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:53:53.577028 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:54:06.287615 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001A2CE1CB500>, 'Connection 
+2025-11-18T09:56:09.943726 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T09:56:10.180380 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T09:56:21.519402 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:56:32.773087 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:56:43.472995 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:56:54.327273 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:57:05.561362 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:57:15.837869 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:57:26.990223 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:57:37.334430 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:57:48.618358 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:57:58.630468 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:58:09.075270 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:58:20.135154 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:58:31.385931 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:58:42.673483 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:58:54.010218 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T09:59:00.990696 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:06.242620 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:11.641698 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:16.876832 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:22.201431 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:28.579079 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:33.829390 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:42.196222 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:47.515175 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:52.747156 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T09:59:58.029803 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:07.148597 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:12.800047 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:19.176774 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:25.197890 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:33.919607 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:39.805144 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:45.586228 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:00:56.715142 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:02.544115 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:11.751640 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:17.211920 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:25.502772 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:30.755239 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:39.073355 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:44.739420 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:50.470685 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:01:56.296213 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:04.602454 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:09.859493 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:18.284531 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:23.945593 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:30.333121 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:35.916870 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:42.795899 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:02:54.081096 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF6060950>, 'Connection 
+2025-11-18T10:03:06.034733 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F2C0>, 'Connection 
+2025-11-18T10:03:17.332092 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F0B0>, 'Connection 
+2025-11-18T10:03:28.543284 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604E8A0>, 'Connection 
+2025-11-18T10:03:36.187223 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T10:03:42.365152 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:03:49.737126 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:03:55.070294 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:01.432417 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:07.152292 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:13.591771 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:19.007262 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:24.685087 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:30.613929 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:36.824113 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:43.380950 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:50.424874 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:04:55.822311 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:01.631819 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:07.016884 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:15.597354 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:20.915707 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:26.195328 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:31.528864 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:37.865261 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:46.234345 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:51.521537 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:05:56.752022 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:02.074949 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:07.425586 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:12.657638 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:17.871020 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:23.165092 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:28.566585 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:34.079435 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:44.007182 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T10:06:49.673384 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:06:55.007835 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:00.238627 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:06.041218 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:11.289761 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:16.509038 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:22.073791 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:27.348652 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:32.607156 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:38.077345 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:43.296626 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:48.762846 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:07:57.202483 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:08:02.715068 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:08:09.206468 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:08:14.697865 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:08:27.623109 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:08:39.167404 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F590>, 'Connection 
+2025-11-18T10:08:50.368702 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604FF80>, 'Connection 
+2025-11-18T10:09:01.587128 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604EC90>, 'Connection 
+2025-11-18T10:09:12.819353 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604CE90>, 'Connection 
+2025-11-18T10:09:24.178995 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601EF00>, 'Connection 
+2025-11-18T10:09:35.312502 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F620>, 'Connection 
+2025-11-18T10:09:46.603518 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604FE90>, 'Connection 
+2025-11-18T10:09:57.908790 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604F560>, 'Connection 
+2025-11-18T10:10:09.229068 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601E0C0>, 'Connection 
+2025-11-18T10:10:20.450955 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F800>, 'Connection 
+2025-11-18T10:10:31.766165 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604FD40>, 'Connection 
+2025-11-18T10:10:43.098390 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604C9E0>, 'Connection 
+2025-11-18T10:10:54.389045 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF6060710>, 'Connection 
+2025-11-18T10:11:05.627057 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604E030>, 'Connection 
+2025-11-18T10:11:16.825952 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604D9A0>, 'Connection 
+2025-11-18T10:11:28.041440 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604CE60>, 'Connection 
+2025-11-18T10:11:39.324206 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601F3B0>, 'Connection 
+2025-11-18T10:11:50.569956 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601FF80>, 'Connection 
+2025-11-18T10:12:01.732288 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF5CDCAA0>, 'Connection 
+2025-11-18T10:12:13.059158 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604CF50>, 'Connection 
+2025-11-18T10:12:24.300755 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604C500>, 'Connection 
+2025-11-18T10:12:35.539147 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF6061D90>, 'Connection 
+2025-11-18T10:12:46.682142 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604F6E0>, 'Connection 
+2025-11-18T10:12:57.851666 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604FC20>, 'Connection 
+2025-11-18T10:13:09.118738 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF604DD00>, 'Connection 
+2025-11-18T10:13:20.339135 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BEF601E210>, 'Connection 
+2025-11-18T10:13:25.828553 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T10:13:31.088921 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:13:38.324876 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:13:44.065389 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:13:49.507245 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:13:54.790501 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:03.091279 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:08.355784 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:13.624206 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:18.920015 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:27.303115 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:32.617063 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:37.944207 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:43.654940 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:51.914266 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:14:57.195968 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:05.598927 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:11.059632 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:19.368143 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:25.024406 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:31.434337 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:36.821185 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:42.188467 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:47.467626 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:53.807870 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:15:59.152148 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:06.171002 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:11.445689 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:19.686080 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:25.165074 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:33.581420 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:38.958384 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:16:50.219576 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:17:01.380198 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:17:12.594003 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:17:24.078534 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:17:35.549841 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:17:47.110589 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:17:58.215879 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:18:09.471559 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:18:20.902820 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:18:36.175770 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:18:43.479911 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:18:51.971100 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:00.223027 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:05.508080 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:10.874732 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:16.264003 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:21.811201 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:27.010166 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:32.373225 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:37.648173 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:43.268004 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:48.724663 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:19:54.456643 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:00.078561 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:05.423656 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:10.753471 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:16.074391 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:21.706125 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:27.074072 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:32.504638 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:38.180828 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:43.620136 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:49.009257 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:20:55.458332 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:00.890011 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:06.326389 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:12.147389 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:20.926510 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:26.219064 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:34.661068 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:40.109035 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:45.511412 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:50.801676 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:21:56.264875 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:01.722714 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:07.166741 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:12.482363 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:20.834685 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:26.210232 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:31.533804 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:37.093093 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:42.375312 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:47.989816 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:22:56.280715 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:01.545757 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:09.926027 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:15.456561 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:23.770318 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:29.102754 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:34.427832 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:40.212752 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:48.777573 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:54.162734 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:23:59.398330 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:04.646923 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:13.101361 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:18.419596 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:23.861186 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:29.394155 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:34.772980 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:40.146951 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:46.595956 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:51.957585 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:24:57.570693 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:02.933242 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:11.221273 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:16.522695 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:21.874156 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:27.296647 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:35.593433 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:41.088296 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:49.469640 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:25:54.790760 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:26:01.608826 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:26:07.041185 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:26:12.906275 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:26:18.975284 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:26:26.161353 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:27:57.467051 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T10:27:57.667997 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T10:28:02.948848 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:08.612278 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:17.022480 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:22.281320 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:27.875048 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:33.685001 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:42.052435 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:47.742841 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:28:56.274508 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:01.768720 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:07.329188 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:12.933560 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:21.734396 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:27.378179 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:35.876216 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:41.783772 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:50.292249 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:29:57.305595 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:03.029984 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:11.775364 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:17.236945 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:22.622997 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:28.061024 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:33.385344 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:38.740255 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:44.344253 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:49.615979 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:30:55.055884 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:03.475058 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:08.944447 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:17.488512 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:34.704986 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:40.178141 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:45.501894 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:50.926390 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:31:56.925490 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:02.127585 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:07.596001 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:14.788801 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:20.050452 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:25.845498 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:31.688909 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:37.034207 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:42.524231 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:48.104168 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:32:53.539838 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:02.172594 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:07.745524 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:13.426194 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:19.155321 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T10:33:25.022149 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:31.074932 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:36.646846 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:42.137909 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:50.809499 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:33:56.647324 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:34:02.226758 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:34:13.713354 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:34:28.157297 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:34:38.317785 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T10:34:52.809298 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T10:34:59.645084 Report sent status=None resp=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-11-18T13:01:26.604347 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T13:01:29.919271 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T13:01:36.322670 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:01:44.803362 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:01:50.442999 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:01:55.720491 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:02:00.948877 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:02:09.236645 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:02:20.467817 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000017120588BF0>, 'Connection 
+2025-11-18T13:02:50.097787 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T13:02:50.587767 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T13:02:56.141132 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:03:07.461690 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B679F4D0>, 'Connection 
+2025-11-18T13:03:16.446257 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:03:21.716763 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:03:32.941538 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B67CCC50>, 'Connection 
+2025-11-18T13:03:38.512765 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:03:43.982149 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:03:49.599865 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:04:00.963462 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:04:12.227239 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:04:22.612009 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:04:33.864780 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:04:45.509434 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:04:56.862193 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:05:02.648582 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:05:11.051211 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:05:22.590913 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:05:34.056693 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T13:05:39.661202 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T13:05:50.956979 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B67CE210>, 'Connection 
+2025-11-18T13:09:38.300731 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B64BCB00>, 'Connection 
+2025-11-18T13:09:49.604209 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B679F230>, 'Connection 
+2025-11-18T13:17:39.505664 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000215B67CF770>, 'Connection 
+2025-11-18T14:11:57.784156 Starting ARP agent for device victim-1, reporting to http://10.227.18.98:5000/report every 5s
+2025-11-18T14:11:58.117728 Report sent status=200 resp={
+  "alert": false,
+  "status": "ok"
+}
+
+2025-11-18T14:12:03.475615 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:08.858888 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:17.129454 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:22.480378 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:27.698665 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:32.978603 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:39.365460 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:12:50.546493 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T14:12:59.723892 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:13:04.974394 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:13:16.222687 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000256B50AF350>, 'Connection 
+2025-11-18T14:13:30.433929 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T14:13:40.020965 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:13:48.670147 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:14:03.021480 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T14:14:13.195868 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:14:21.641591 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:14:27.992370 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:14:34.133738 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:14:45.317753 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000256B50AC980>, 'Connection 
+2025-11-18T14:14:53.544482 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:04.783822 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T14:15:13.458192 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:24.920829 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Read timed out. (read timeout=6)
+2025-11-18T14:15:30.190717 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:38.675492 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:44.194451 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:50.114245 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:15:55.269477 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:00.589014 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:05.840839 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:11.234854 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:16.454089 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:24.951739 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:30.167591 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:36.480479 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:42.231600 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:50.375091 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:16:55.629589 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:04.030918 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:09.333601 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:14.710070 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:20.323206 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:26.493347 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:31.652262 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:40.152794 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:45.332744 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:53.584704 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:17:59.478653 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:04.631683 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:09.831860 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:16.159752 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:21.384039 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:26.574148 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:34.833043 Report sent status=200 resp={
+  "status": "ok"
+}
+
+2025-11-18T14:18:45.964560 Report sent status=None resp=HTTPConnectionPool(host='10.227.18.98', port=5000): Max retries exceeded with url: /report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000256B504E390>, 'Connection 

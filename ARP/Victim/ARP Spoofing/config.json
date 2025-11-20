@@ -1,0 +1,7 @@
+{
+  "collector_url": "http://10.227.18.98:5000/report",
+  "device_id": "victim-1",
+  "device_token": "javeria",
+  "interval_seconds": 5,
+  "verify_tls": false
+}
